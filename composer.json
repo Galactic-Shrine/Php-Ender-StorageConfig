@@ -1,0 +1,16 @@
+{
+  "name": "ender/storage-config",
+  "description": "Optional versioned storage adapter for Ender configuration.",
+  "type": "library",
+  "license": "BSD-3-Clause",
+  "require": {
+    "php": "^8.4",
+    "ender/config": "^0.1",
+    "ender/storage": "^0.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "GalacticShrine\\Ender\\StorageConfigBridge\\": ""
+    }
+  }
+}
